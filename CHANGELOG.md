@@ -18,4 +18,4 @@ First public release.
 - Classic `<script>` build defining `window.html2shot`, and `window.html2canvas` with `data-html2canvas`.
 - A benchmark against snapdom, html-to-image, modern-screenshot, html2canvas-pro and html2canvas in Chromium, WebKit and Firefox, and pixel-comparison tests in real browsers.
 
-[1.0.0]: https://github.com/ckgiri/html2shot/releases/tag/v1.0.0
+[1.0.0]: https://github.com/html2shot/html2shot/releases/tag/v1.0.0

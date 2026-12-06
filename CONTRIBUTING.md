@@ -18,13 +18,13 @@ Thanks for helping. Small, focused pull requests are the easiest to review.
 - `test/html2shot.test.js` runs in Node: resource embedding, fonts, the classic build.
 - `test/browser/run.mjs` runs in real Chromium, WebKit and Firefox: every benchmark page compared pixel by pixel with the browser's own screenshot, and every option.
 - `bench/` compares html2shot with other libraries. `bench/fixtures.mjs` holds the test pages.
-- `docs/` is the live demo at https://ckgiri.github.io/html2shot/, served by GitHub Pages from the main branch. After changing `src/`, run `npm run docs` to update `docs/html2shot.global.js`; a test fails when it is out of date.
+- `docs/` is the live demo at https://html2shot.github.io/html2shot/, served by GitHub Pages from the main branch. After changing `src/`, run `npm run docs` to update `docs/html2shot.global.js`; a test fails when it is out of date.
 - `scripts/size.mjs` fails the build if the bundle grows past its size limit.
 
 ## Setup
 
 ```sh
-git clone https://github.com/ckgiri/html2shot.git
+git clone https://github.com/html2shot/html2shot.git
 cd html2shot
 npm install
 npx playwright-core install chromium webkit firefox   # once, for the browser tests and the benchmark

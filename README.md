@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/html2shot/main/assets/logo-dark.svg">
-  <img src="https://raw.githubusercontent.com/ckgiri/html2shot/main/assets/logo.svg" alt="html2shot logo" width="96" height="96">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/html2shot/html2shot/main/assets/logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/html2shot/html2shot/main/assets/logo.svg" alt="html2shot logo" width="96" height="96">
 </picture>
 
 # html2shot
@@ -19,9 +19,9 @@ but the browser does the drawing, so your screenshot matches the page more close
 
 **PNG** · **JPEG** · **WebP** · **SVG** · **html2canvas API** · **web fonts** · **shadow DOM** · **modern CSS** · **Chrome, Safari, Firefox**
 
-[**Live demo**](https://ckgiri.github.io/html2shot/) · [Quick start](#-quick-start) · [Benchmark](#-benchmark) · [API](#-api) · [Options](#%EF%B8%8F-options) · [Coming from html2canvas](#-coming-from-html2canvas) · [Limits](#-limits) · [FAQ](#-faq) · [Sponsor](#-sponsors)
+[**Live demo**](https://html2shot.github.io/html2shot/) · [Quick start](#-quick-start) · [Benchmark](#-benchmark) · [API](#-api) · [Options](#%EF%B8%8F-options) · [Coming from html2canvas](#-coming-from-html2canvas) · [Limits](#-limits) · [FAQ](#-faq) · [Sponsor](#-sponsors)
 
-⭐ **Star this repo** to follow new releases &nbsp;·&nbsp; 🐛 **[Found a page that renders wrong?](https://github.com/ckgiri/html2shot/issues/new)** &nbsp;·&nbsp; 💖 **[Sponsor the project](#-sponsors)**
+⭐ **Star this repo** to follow new releases &nbsp;·&nbsp; 🐛 **[Found a page that renders wrong?](https://github.com/html2shot/html2shot/issues/new)** &nbsp;·&nbsp; 💖 **[Sponsor the project](#-sponsors)**
 
 </div>
 
@@ -229,10 +229,10 @@ _Be the first sponsor and your logo goes right here._
 
 Using html2shot in your project? Add the badge:
 
-[![Screenshots by html2shot](https://img.shields.io/badge/screenshots-html2shot-4f46e5)](https://github.com/ckgiri/html2shot)
+[![Screenshots by html2shot](https://img.shields.io/badge/screenshots-html2shot-4f46e5)](https://github.com/html2shot/html2shot)
 
 ```md
-[![Screenshots by html2shot](https://img.shields.io/badge/screenshots-html2shot-4f46e5)](https://github.com/ckgiri/html2shot)
+[![Screenshots by html2shot](https://img.shields.io/badge/screenshots-html2shot-4f46e5)](https://github.com/html2shot/html2shot)
 ```
 
 ## 🛠️ Development

@@ -22,13 +22,13 @@
     "snapshot",
     "export-image"
   ],
-  "homepage": "https://github.com/ckgiri/html2shot#readme",
+  "homepage": "https://github.com/html2shot/html2shot#readme",
   "bugs": {
-    "url": "https://github.com/ckgiri/html2shot/issues"
+    "url": "https://github.com/html2shot/html2shot/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ckgiri/html2shot.git"
+    "url": "git+https://github.com/html2shot/html2shot.git"
   },
   "funding": "https://github.com/sponsors/ckgiri",
   "license": "MIT",

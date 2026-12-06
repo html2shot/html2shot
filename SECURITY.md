@@ -8,7 +8,7 @@ If you set `proxy`, html2shot sends image URLs to it. Only use a proxy you contr
 
 ## Reporting a vulnerability
 
-Please report security problems privately through [GitHub's private vulnerability reporting](https://github.com/ckgiri/html2shot/security/advisories/new), not in a public issue. You will get a reply within a few days.
+Please report security problems privately through [GitHub's private vulnerability reporting](https://github.com/html2shot/html2shot/security/advisories/new), not in a public issue. You will get a reply within a few days.
 
 ## Supported versions
 
