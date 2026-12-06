@@ -27,6 +27,14 @@ but the browser does the drawing, so your screenshot matches the page more close
 
 ---
 
+## What is html2shot?
+
+html2shot is a small JavaScript library that turns any part of a web page into an image, right in the visitor's browser. Give it an element (a chart, a receipt, a social card, a whole page) and you get back a PNG, JPEG, WebP, SVG or canvas, ready to download, upload, copy to the clipboard or share. It works with any framework, needs no server or headless browser, and can replace html2canvas without changing your code.
+
+## Why html2shot?
+
+Browsers have no built-in way to screenshot an element, so libraries fake it. html2canvas, the best known, redraws the page with its own CSS engine. Anything it hasn't implemented comes out wrong or blank: modern colours like `color-mix()`, masks, `backdrop-filter`, many text effects. Newer libraries let the browser draw instead, but copy every computed style onto every element, which gets slow on big pages. html2shot lets the browser draw too, and writes each distinct style only once. It's [the most accurate of the six libraries we tested in Chrome, Safari and Firefox](#-benchmark), and about twice as fast as the next best on large pages.
+
 ## 🚀 Quick start
 
 ```sh
