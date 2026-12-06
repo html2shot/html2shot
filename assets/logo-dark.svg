@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-label="html2shot">
+  <title>html2shot</title>
+  <!-- A camera viewfinder around a code tag: HTML, captured. -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#818cf8"/>
+  <path d="M14 25V14h11M39 14h11v11M50 39v11H39M25 50H14V39" fill="none" stroke="#eef2ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 25l-6.5 7 6.5 7M36 25l6.5 7-6.5 7" fill="none" stroke="#eef2ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

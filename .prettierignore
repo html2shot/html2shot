@@ -1,0 +1,7 @@
+dist/
+coverage/
+node_modules/
+package-lock.json
+CHANGELOG.md
+docs/html2shot.global.js
+bench/results.json

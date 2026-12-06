@@ -1,0 +1,2914 @@
+[
+  {
+    "browser": "chromium",
+    "fixture": "Text and web fonts",
+    "library": "html2shot",
+    "score": 96.92592245738902,
+    "size": "608x281",
+    "sizeOk": true,
+    "ms": 194
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Text and web fonts",
+    "library": "snapdom",
+    "score": 96.92592245738902,
+    "size": "608x281",
+    "sizeOk": true,
+    "ms": 182
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Text and web fonts",
+    "library": "html-to-image",
+    "score": 93.09678778797527,
+    "size": "608x281",
+    "sizeOk": true,
+    "ms": 97
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Text and web fonts",
+    "library": "modern-screenshot",
+    "score": 94.19718112005994,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 119
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Text and web fonts",
+    "library": "html2canvas-pro",
+    "score": 96.6994053193482,
+    "size": "608x281",
+    "sizeOk": true,
+    "ms": 153
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Text and web fonts",
+    "library": "html2canvas",
+    "score": 93.37832459262034,
+    "size": "608x281",
+    "sizeOk": true,
+    "ms": 172
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2shot",
+    "score": 99.59258812168035,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 118
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "snapdom",
+    "score": 99.59258812168035,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 119
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html-to-image",
+    "score": 99.14971632061807,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 119
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "modern-screenshot",
+    "score": 98.59141115403187,
+    "size": "608x217",
+    "sizeOk": true,
+    "ms": 226
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2canvas-pro",
+    "score": 98.65629526798648,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 171
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2canvas",
+    "score": 84.32746861419605,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 197
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2shot",
+    "score": 98.99858427714857,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 122
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo-elements and counters",
+    "library": "snapdom",
+    "score": 98.99858427714857,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 158
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html-to-image",
+    "score": 97.73172051965356,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 108
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo-elements and counters",
+    "library": "modern-screenshot",
+    "score": 98.8892821452365,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 111
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2canvas-pro",
+    "score": 98.91010159893405,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 133
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2canvas",
+    "score": 97.65572951365756,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 168
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2shot",
+    "score": 99.70450490633364,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 144
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "snapdom",
+    "score": 99.70450490633364,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 192
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html-to-image",
+    "score": 99.31655144216474,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 112
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "modern-screenshot",
+    "score": 99.70450490633364,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 112
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2canvas-pro",
+    "score": 99.13906853999406,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 115
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2canvas",
+    "score": 98.78456735057985,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 151
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Form controls with typed values",
+    "library": "html2shot",
+    "score": 99.37941270860077,
+    "size": "608x410",
+    "sizeOk": true,
+    "ms": 107
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Form controls with typed values",
+    "library": "snapdom",
+    "score": 99.25826379974326,
+    "size": "608x410",
+    "sizeOk": true,
+    "ms": 85
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Form controls with typed values",
+    "library": "html-to-image",
+    "score": 98.14425545571245,
+    "size": "608x410",
+    "sizeOk": true,
+    "ms": 104
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Form controls with typed values",
+    "library": "modern-screenshot",
+    "score": 98.83825417201541,
+    "size": "608x410",
+    "sizeOk": true,
+    "ms": 85
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Form controls with typed values",
+    "library": "html2canvas-pro",
+    "score": 98.54099807445444,
+    "size": "608x410",
+    "sizeOk": true,
+    "ms": 148
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Form controls with typed values",
+    "library": "html2canvas",
+    "score": 97.67851412066753,
+    "size": "608x410",
+    "sizeOk": true,
+    "ms": 224
+  },
+  {
+    "browser": "chromium",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2shot",
+    "score": 98.53344298245614,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 189
+  },
+  {
+    "browser": "chromium",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "snapdom",
+    "score": 98.53344298245614,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 178
+  },
+  {
+    "browser": "chromium",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html-to-image",
+    "score": 98.53686951754386,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 109
+  },
+  {
+    "browser": "chromium",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "modern-screenshot",
+    "score": 99.5545504385965,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 147
+  },
+  {
+    "browser": "chromium",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2canvas-pro",
+    "score": 97.92180646929825,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 154
+  },
+  {
+    "browser": "chromium",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2canvas",
+    "score": 97.92180646929825,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 184
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Canvas drawn by script",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 69
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Canvas drawn by script",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 123
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Canvas drawn by script",
+    "library": "html-to-image",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 79
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Canvas drawn by script",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 37
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Canvas drawn by script",
+    "library": "html2canvas-pro",
+    "score": 99.98418522267207,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 87
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Canvas drawn by script",
+    "library": "html2canvas",
+    "score": 99.98418522267207,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 108
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 55
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 67
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html-to-image",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 49
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 33
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2canvas-pro",
+    "score": 99.87714618100128,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 147
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2canvas",
+    "score": 90.8737163029525,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 98
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Scrolled containers",
+    "library": "html2shot",
+    "score": 99.31149154821361,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 91
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Scrolled containers",
+    "library": "snapdom",
+    "score": 99.31149154821361,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 163
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Scrolled containers",
+    "library": "html-to-image",
+    "score": 94.17018824433346,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 212
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Scrolled containers",
+    "library": "modern-screenshot",
+    "score": 98.51973684210526,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 232
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Scrolled containers",
+    "library": "html2canvas-pro",
+    "score": 99.31149154821361,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 140
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Scrolled containers",
+    "library": "html2canvas",
+    "score": 98.615179600461,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 158
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2shot",
+    "score": 99.39449808998302,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 105
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Shadow DOM and slots",
+    "library": "snapdom",
+    "score": 99.39449808998302,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 135
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Shadow DOM and slots",
+    "library": "html-to-image",
+    "score": 97.24042338709677,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 109
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Shadow DOM and slots",
+    "library": "modern-screenshot",
+    "score": 99.39449808998302,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 89
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2canvas-pro",
+    "score": 99.39449808998302,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 152
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2canvas",
+    "score": 97.80281727504244,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 170
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2shot",
+    "score": 97.25816946211683,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 183
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "snapdom",
+    "score": 97.20575477154425,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 154
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html-to-image",
+    "score": 93.57106709080392,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 123
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "modern-screenshot",
+    "score": 97.25816946211683,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 168
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2canvas-pro",
+    "score": 97.22141893194525,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 158
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2canvas",
+    "score": 94.24342105263158,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 180
+  },
+  {
+    "browser": "chromium",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2shot",
+    "score": 99.08124646293153,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 136
+  },
+  {
+    "browser": "chromium",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "snapdom",
+    "score": 99.08124646293153,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 120
+  },
+  {
+    "browser": "chromium",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html-to-image",
+    "score": 96.82813384267119,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 156
+  },
+  {
+    "browser": "chromium",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "modern-screenshot",
+    "score": 99.08124646293153,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 86
+  },
+  {
+    "browser": "chromium",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2canvas-pro",
+    "score": 99.08124646293153,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 120
+  },
+  {
+    "browser": "chromium",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2canvas",
+    "score": 0,
+    "ms": null,
+    "error": "page.evaluate: Error: Attempting to parse an unsupported color function \"color\""
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2shot",
+    "score": 99.57461124401914,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 92
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "snapdom",
+    "score": 99.57834928229666,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 165
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html-to-image",
+    "score": 94.21127392344498,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 95
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "modern-screenshot",
+    "score": 94.98355263157895,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 101
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2canvas-pro",
+    "score": 98.79784688995215,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 163
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2canvas",
+    "score": 63.14967105263158,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 193
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2shot",
+    "score": 97.54945249028611,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 176
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "snapdom",
+    "score": 97.09245849523137,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 124
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html-to-image",
+    "score": 93.02477039915225,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 99
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "modern-screenshot",
+    "score": 93.07665135994348,
+    "size": "608x297",
+    "sizeOk": true,
+    "ms": 127
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2canvas-pro",
+    "score": 96.56205845990816,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 149
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2canvas",
+    "score": 83.83797686329919,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 196
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2shot",
+    "score": 99.39692982456141,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 193
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "snapdom",
+    "score": 99.39692982456141,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 258
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html-to-image",
+    "score": 89.81019358741682,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 188
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "modern-screenshot",
+    "score": 99.39692982456141,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 223
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2canvas-pro",
+    "score": 90.97285238959468,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 160
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2canvas",
+    "score": 90.67084467634604,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 183
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2shot",
+    "score": 98.16082958325181,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 121
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "snapdom",
+    "score": 98.16082958325181,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 160
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html-to-image",
+    "score": 96.01900313050284,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 124
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "modern-screenshot",
+    "score": 94.67386519272158,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 78
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2canvas-pro",
+    "score": 98.1229211504598,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 146
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2canvas",
+    "score": 96.18041968303659,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 143
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2shot",
+    "score": 98.50195590327169,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 168
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "snapdom",
+    "score": 98.50195590327169,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 223
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html-to-image",
+    "score": 95.674786628734,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 120
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "modern-screenshot",
+    "score": 96.6286069904491,
+    "size": "608x258",
+    "sizeOk": true,
+    "ms": 122
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2canvas-pro",
+    "score": 97.3379394432026,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 204
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2canvas",
+    "score": 88.59352773826458,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 184
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Large page (400 rows)",
+    "library": "html2shot",
+    "score": 98.20781439644709,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 452
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Large page (400 rows)",
+    "library": "snapdom",
+    "score": 98.20218252326308,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 772
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Large page (400 rows)",
+    "library": "html-to-image",
+    "score": 97.24921785924455,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 4059
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Large page (400 rows)",
+    "library": "modern-screenshot",
+    "score": 98.20781439644709,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 1404
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Large page (400 rows)",
+    "library": "html2canvas-pro",
+    "score": 98.19709659696936,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 522
+  },
+  {
+    "browser": "chromium",
+    "fixture": "Large page (400 rows)",
+    "library": "html2canvas",
+    "score": 95.74401354867777,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 609
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Text and web fonts",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 201
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Text and web fonts",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 424
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Text and web fonts",
+    "library": "html-to-image",
+    "score": 94.4437265037594,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 135
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Text and web fonts",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 97
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Text and web fonts",
+    "library": "html2canvas-pro",
+    "score": 96.95429981203007,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 127
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Text and web fonts",
+    "library": "html2canvas",
+    "score": 94.015507518797,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 151
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 157
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 337
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html-to-image",
+    "score": 98.04442298406568,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 130
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "modern-screenshot",
+    "score": 99.3262614678899,
+    "size": "608x217",
+    "sizeOk": true,
+    "ms": 572
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2canvas-pro",
+    "score": 98.78304563013037,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 544
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2canvas",
+    "score": 84.42932158377594,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 189
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 326
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo-elements and counters",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 1087
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html-to-image",
+    "score": 99.06208361092604,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 329
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo-elements and counters",
+    "library": "modern-screenshot",
+    "score": 99.86050966022651,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 888
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2canvas-pro",
+    "score": 99.2119836775483,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 1134
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2canvas",
+    "score": 98.1376998667555,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 285
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 243
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 485
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html-to-image",
+    "score": 99.42898825453464,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 321
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 1816
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2canvas-pro",
+    "score": 97.81630984240262,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 463
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2canvas",
+    "score": 97.48503939934582,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 279
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Form controls with typed values",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x418",
+    "sizeOk": true,
+    "ms": 230
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Form controls with typed values",
+    "library": "snapdom",
+    "score": 99.72181125661042,
+    "size": "608x418",
+    "sizeOk": true,
+    "ms": 740
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Form controls with typed values",
+    "library": "html-to-image",
+    "score": 98.89432762528331,
+    "size": "608x418",
+    "sizeOk": true,
+    "ms": 973
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Form controls with typed values",
+    "library": "modern-screenshot",
+    "score": 99.2645901536137,
+    "size": "608x418",
+    "sizeOk": true,
+    "ms": 626
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Form controls with typed values",
+    "library": "html2canvas-pro",
+    "score": 99.03637307982875,
+    "size": "608x418",
+    "sizeOk": true,
+    "ms": 175
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Form controls with typed values",
+    "library": "html2canvas",
+    "score": 98.26633719466129,
+    "size": "608x418",
+    "sizeOk": true,
+    "ms": 475
+  },
+  {
+    "browser": "webkit",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2shot",
+    "score": 98.97889254385966,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 198
+  },
+  {
+    "browser": "webkit",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "snapdom",
+    "score": 98.97889254385966,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 411
+  },
+  {
+    "browser": "webkit",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html-to-image",
+    "score": 98.98231907894737,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 124
+  },
+  {
+    "browser": "webkit",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 167
+  },
+  {
+    "browser": "webkit",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2canvas-pro",
+    "score": 98.28673245614034,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 186
+  },
+  {
+    "browser": "webkit",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2canvas",
+    "score": 98.28673245614034,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 226
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Canvas drawn by script",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 95
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Canvas drawn by script",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 380
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Canvas drawn by script",
+    "library": "html-to-image",
+    "score": 37.52767586032389,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 133
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Canvas drawn by script",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 168
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Canvas drawn by script",
+    "library": "html2canvas-pro",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 109
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Canvas drawn by script",
+    "library": "html2canvas",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 96
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 121
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 269
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html-to-image",
+    "score": 99.28945362644416,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 100
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 847
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2canvas-pro",
+    "score": 95.96487885109114,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 297
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2canvas",
+    "score": 90.9459242618742,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 133
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Scrolled containers",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 136
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Scrolled containers",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 663
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Scrolled containers",
+    "library": "html-to-image",
+    "score": 98.7778524779101,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 184
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Scrolled containers",
+    "library": "modern-screenshot",
+    "score": 98.74543795620438,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 304
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Scrolled containers",
+    "library": "html2canvas-pro",
+    "score": 99.43994909719555,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 168
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Scrolled containers",
+    "library": "html2canvas",
+    "score": 98.86549174029965,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 174
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 151
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Shadow DOM and slots",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 284
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Shadow DOM and slots",
+    "library": "html-to-image",
+    "score": 98.06544460950764,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 117
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Shadow DOM and slots",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 102
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2canvas-pro",
+    "score": 99.22737160441426,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 131
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2canvas",
+    "score": 97.89898132427844,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 156
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2shot",
+    "score": 99.99638519375361,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 174
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "snapdom",
+    "score": 99.94638037401195,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 326
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html-to-image",
+    "score": 96.36892712550608,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 142
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "modern-screenshot",
+    "score": 99.99638519375361,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 169
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2canvas-pro",
+    "score": 98.41731733179103,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 142
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2canvas",
+    "score": 94.60188933873145,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 160
+  },
+  {
+    "browser": "webkit",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 119
+  },
+  {
+    "browser": "webkit",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 305
+  },
+  {
+    "browser": "webkit",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html-to-image",
+    "score": 97.77341539332201,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 94
+  },
+  {
+    "browser": "webkit",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 194
+  },
+  {
+    "browser": "webkit",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2canvas-pro",
+    "score": 98.79651245048105,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 116
+  },
+  {
+    "browser": "webkit",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2canvas",
+    "score": 0,
+    "ms": null,
+    "error": "page.evaluate: Error: Attempting to parse an unsupported color function \"color\""
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 159
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 355
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html-to-image",
+    "score": 98.00837320574163,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 156
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 777
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2canvas-pro",
+    "score": 98.27526913875599,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 193
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2canvas",
+    "score": 63.70663875598086,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 185
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 156
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "snapdom",
+    "score": 99.32444365948429,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 291
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html-to-image",
+    "score": 94.04527993641823,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 130
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "modern-screenshot",
+    "score": 94.6623322147651,
+    "size": "608x297",
+    "sizeOk": true,
+    "ms": 748
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2canvas-pro",
+    "score": 96.42021370540445,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 144
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2canvas",
+    "score": 84.26627075238432,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 166
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2shot",
+    "score": 99.98771173623715,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 246
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "snapdom",
+    "score": 99.98771173623715,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 385
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html-to-image",
+    "score": 82.01329022988506,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 392
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "modern-screenshot",
+    "score": 91.83539398064126,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 543
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2canvas-pro",
+    "score": 91.04752722323049,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 185
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2canvas",
+    "score": 90.81830384150031,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 426
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 169
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 332
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html-to-image",
+    "score": 96.8163030718059,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 184
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "modern-screenshot",
+    "score": 95.08657796908628,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 59
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2canvas-pro",
+    "score": 98.33202895715124,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 107
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2canvas",
+    "score": 96.54605263157895,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 104
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2shot",
+    "score": 97.85477487664474,
+    "size": "608x255",
+    "sizeOk": true,
+    "ms": 216
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "snapdom",
+    "score": 89.82190583881578,
+    "size": "608x255",
+    "sizeOk": true,
+    "ms": 1369
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html-to-image",
+    "score": 96.1438630756579,
+    "size": "608x255",
+    "sizeOk": true,
+    "ms": 199
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "modern-screenshot",
+    "score": 97.76418585526315,
+    "size": "608x255",
+    "sizeOk": true,
+    "ms": 383
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2canvas-pro",
+    "score": 91.67287726151315,
+    "size": "608x256",
+    "sizeOk": true,
+    "ms": 398
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2canvas",
+    "score": 95.99930612664474,
+    "size": "608x256",
+    "sizeOk": true,
+    "ms": 194
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Large page (400 rows)",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 531
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Large page (400 rows)",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 1218
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Large page (400 rows)",
+    "library": "html-to-image",
+    "score": 97.32033462521608,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 2956
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Large page (400 rows)",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 2379
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Large page (400 rows)",
+    "library": "html2canvas-pro",
+    "score": 97.8599025571003,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 693
+  },
+  {
+    "browser": "webkit",
+    "fixture": "Large page (400 rows)",
+    "library": "html2canvas",
+    "score": 96.09951117639487,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 1503
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Text and web fonts",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 110
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Text and web fonts",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 183
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Text and web fonts",
+    "library": "html-to-image",
+    "score": 94.25223214285714,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 167
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Text and web fonts",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 386
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Text and web fonts",
+    "library": "html2canvas-pro",
+    "score": 99.80204417293234,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 191
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Text and web fonts",
+    "library": "html2canvas",
+    "score": 95.21440319548871,
+    "size": "608x280",
+    "sizeOk": true,
+    "ms": 260
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 78
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 210
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html-to-image",
+    "score": 99.14443505552873,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 166
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "modern-screenshot",
+    "score": 98.41033920811202,
+    "size": "608x217",
+    "sizeOk": true,
+    "ms": 435
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2canvas-pro",
+    "score": 99.02673829068083,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 167
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Cards: flex, grid, shadows, gradients",
+    "library": "html2canvas",
+    "score": 84.39989739256399,
+    "size": "608x218",
+    "sizeOk": true,
+    "ms": 174
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 120
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo-elements and counters",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 262
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html-to-image",
+    "score": 99.00378914057295,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 134
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo-elements and counters",
+    "library": "modern-screenshot",
+    "score": 99.84021069287142,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 179
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2canvas-pro",
+    "score": 99.88861592271819,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 386
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo-elements and counters",
+    "library": "html2canvas",
+    "score": 98.33236175882745,
+    "size": "608x316",
+    "sizeOk": true,
+    "ms": 571
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 169
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 762
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html-to-image",
+    "score": 99.65432649420161,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 3123
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 1043
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2canvas-pro",
+    "score": 99.48752973535534,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 670
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Images: same-origin, CORS, srcset, backgrounds",
+    "library": "html2canvas",
+    "score": 98.97877639012786,
+    "size": "608x354",
+    "sizeOk": true,
+    "ms": 355
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Form controls with typed values",
+    "library": "html2shot",
+    "score": 99.8204631318395,
+    "size": "608x404",
+    "sizeOk": true,
+    "ms": 144
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Form controls with typed values",
+    "library": "snapdom",
+    "score": 99.65517522146952,
+    "size": "608x404",
+    "sizeOk": true,
+    "ms": 197
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Form controls with typed values",
+    "library": "html-to-image",
+    "score": 98.40167404898385,
+    "size": "608x404",
+    "sizeOk": true,
+    "ms": 505
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Form controls with typed values",
+    "library": "modern-screenshot",
+    "score": 98.6675188900469,
+    "size": "608x404",
+    "sizeOk": true,
+    "ms": 423
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Form controls with typed values",
+    "library": "html2canvas-pro",
+    "score": 99.05020518499218,
+    "size": "608x404",
+    "sizeOk": true,
+    "ms": 577
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Form controls with typed values",
+    "library": "html2canvas",
+    "score": 97.97949778530484,
+    "size": "608x404",
+    "sizeOk": true,
+    "ms": 260
+  },
+  {
+    "browser": "firefox",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2shot",
+    "score": 98.97889254385966,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 112
+  },
+  {
+    "browser": "firefox",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "snapdom",
+    "score": 98.97889254385966,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 1046
+  },
+  {
+    "browser": "firefox",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html-to-image",
+    "score": 98.98231907894737,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 85
+  },
+  {
+    "browser": "firefox",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 202
+  },
+  {
+    "browser": "firefox",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2canvas-pro",
+    "score": 98.22505482456141,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 280
+  },
+  {
+    "browser": "firefox",
+    "fixture": "SVG: gradients and icon sprites",
+    "library": "html2canvas",
+    "score": 98.22505482456141,
+    "size": "608x96",
+    "sizeOk": true,
+    "ms": 343
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Canvas drawn by script",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 31
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Canvas drawn by script",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 430
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Canvas drawn by script",
+    "library": "html-to-image",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 50
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Canvas drawn by script",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 216
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Canvas drawn by script",
+    "library": "html2canvas-pro",
+    "score": 99.98734817813765,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 112
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Canvas drawn by script",
+    "library": "html2canvas",
+    "score": 99.98734817813765,
+    "size": "608x208",
+    "sizeOk": true,
+    "ms": 84
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 51
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 84
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html-to-image",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 107
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 797
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2canvas-pro",
+    "score": 99.99398267008985,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 163
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Transforms, filters, clip-path, blend modes",
+    "library": "html2canvas",
+    "score": 90.99757301026958,
+    "size": "608x328",
+    "sizeOk": true,
+    "ms": 113
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Scrolled containers",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 93
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Scrolled containers",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 81
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Scrolled containers",
+    "library": "html-to-image",
+    "score": 98.77064925086438,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 100
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Scrolled containers",
+    "library": "modern-screenshot",
+    "score": 98.74723876296581,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 173
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Scrolled containers",
+    "library": "html2canvas-pro",
+    "score": 100,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 164
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Scrolled containers",
+    "library": "html2canvas",
+    "score": 99.10499903956973,
+    "size": "608x274",
+    "sizeOk": true,
+    "ms": 204
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 59
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Shadow DOM and slots",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 97
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Shadow DOM and slots",
+    "library": "html-to-image",
+    "score": 98.29159592529712,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 343
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Shadow DOM and slots",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 156
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2canvas-pro",
+    "score": 100,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 155
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Shadow DOM and slots",
+    "library": "html2canvas",
+    "score": 98.29424872665535,
+    "size": "608x248",
+    "sizeOk": true,
+    "ms": 128
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2shot",
+    "score": 99.9921679197995,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 143
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "snapdom",
+    "score": 99.9433680354733,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 86
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html-to-image",
+    "score": 96.15143628301523,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 118
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "modern-screenshot",
+    "score": 99.9921679197995,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 170
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2canvas-pro",
+    "score": 99.92951127819549,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 141
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Tables, ellipsis, line clamp",
+    "library": "html2canvas",
+    "score": 96.06347599768652,
+    "size": "608x273",
+    "sizeOk": true,
+    "ms": 131
+  },
+  {
+    "browser": "firefox",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 52
+  },
+  {
+    "browser": "firefox",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 63
+  },
+  {
+    "browser": "firefox",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html-to-image",
+    "score": 98.07229767968307,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 61
+  },
+  {
+    "browser": "firefox",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 167
+  },
+  {
+    "browser": "firefox",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2canvas-pro",
+    "score": 100,
+    "size": "608x186",
+    "sizeOk": true,
+    "ms": 121
+  },
+  {
+    "browser": "firefox",
+    "fixture": "CSS variables, dark theme, color-mix",
+    "library": "html2canvas",
+    "score": 0,
+    "ms": null,
+    "error": "page.evaluate: Attempting to parse an unsupported color function \"color\""
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 74
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "snapdom",
+    "score": 99.5005980861244,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 193
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html-to-image",
+    "score": 99.19482655502392,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 95
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 739
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2canvas-pro",
+    "score": 99.23220693779903,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 185
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Gradient text, masks, border-image, outlines",
+    "library": "html2canvas",
+    "score": 63.703648325358856,
+    "size": "608x220",
+    "sizeOk": true,
+    "ms": 421
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 71
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "snapdom",
+    "score": 96.52066407629812,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 154
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html-to-image",
+    "score": 94.09053779583186,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 92
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "modern-screenshot",
+    "score": 93.67328240904274,
+    "size": "608x297",
+    "sizeOk": true,
+    "ms": 792
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2canvas-pro",
+    "score": 98.954653832568,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 162
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Pseudo images, drop caps, markers",
+    "library": "html2canvas",
+    "score": 95.82082303073119,
+    "size": "608x298",
+    "sizeOk": true,
+    "ms": 164
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 108
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 327
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html-to-image",
+    "score": 90.15521022383545,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 129
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "modern-screenshot",
+    "score": 0,
+    "ms": null,
+    "error": "page.evaluate: timeout after 20 s"
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2canvas-pro",
+    "score": 91.318814277072,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 164
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Iframes, video poster, picture, lazy images",
+    "library": "html2canvas",
+    "score": 90.89297867513612,
+    "size": "608x348",
+    "sizeOk": true,
+    "ms": 183
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 97
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 97
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html-to-image",
+    "score": 96.79673742907454,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 106
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "modern-screenshot",
+    "score": 94.97346409704559,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 69
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2canvas-pro",
+    "score": 99.95903443553121,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 128
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Web fonts from a cross-origin stylesheet",
+    "library": "html2canvas",
+    "score": 97.31522696145568,
+    "size": "608x269",
+    "sizeOk": true,
+    "ms": 140
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2shot",
+    "score": 99.88759906523065,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 105
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "snapdom",
+    "score": 92.09573765494818,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 171
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html-to-image",
+    "score": 97.24331944726681,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 148
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "modern-screenshot",
+    "score": 97.44970534444218,
+    "size": "608x258",
+    "sizeOk": true,
+    "ms": 358
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2canvas-pro",
+    "score": 93.18228002438529,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 219
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Vertical text, sticky, backdrop-filter, details",
+    "library": "html2canvas",
+    "score": 96.27616338142654,
+    "size": "608x259",
+    "sizeOk": true,
+    "ms": 187
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Large page (400 rows)",
+    "library": "html2shot",
+    "score": 100,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 429
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Large page (400 rows)",
+    "library": "snapdom",
+    "score": 100,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 1071
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Large page (400 rows)",
+    "library": "html-to-image",
+    "score": 97.29448835006804,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 4725
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Large page (400 rows)",
+    "library": "modern-screenshot",
+    "score": 100,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 1598
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Large page (400 rows)",
+    "library": "html2canvas-pro",
+    "score": 100,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 842
+  },
+  {
+    "browser": "firefox",
+    "fixture": "Large page (400 rows)",
+    "library": "html2canvas",
+    "score": 96.72814028651293,
+    "size": "608x11448",
+    "sizeOk": true,
+    "ms": 802
+  }
+]

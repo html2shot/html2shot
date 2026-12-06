@@ -1,0 +1,96 @@
+{
+  "name": "html2shot",
+  "version": "1.0.0",
+  "description": "Screenshot any HTML element to PNG, JPEG, WebP, SVG or canvas. A faster, more accurate html2canvas alternative with a compatible API: real browser rendering, web fonts, shadow DOM, pseudo-elements and modern CSS. Zero dependencies.",
+  "keywords": [
+    "html2canvas",
+    "html2canvas-alternative",
+    "screenshot",
+    "dom-to-image",
+    "html-to-image",
+    "dom-screenshot",
+    "element-screenshot",
+    "html-to-png",
+    "html-to-canvas",
+    "canvas",
+    "png",
+    "jpeg",
+    "webp",
+    "svg",
+    "foreignobject",
+    "capture",
+    "snapshot",
+    "export-image"
+  ],
+  "homepage": "https://github.com/ckgiri/html2shot#readme",
+  "bugs": {
+    "url": "https://github.com/ckgiri/html2shot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ckgiri/html2shot.git"
+  },
+  "funding": "https://github.com/sponsors/ckgiri",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "./dist/html2shot.global.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./global": "./dist/html2shot.global.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "unpkg": "./dist/html2shot.global.js",
+  "jsdelivr": "./dist/html2shot.global.js",
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/clean.mjs && tsc -p tsconfig.json && node scripts/build-global.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "npm run build && node --test \"test/*.test.js\"",
+    "test:coverage": "npm run build && node --test --experimental-test-coverage --test-coverage-include=\"dist/resources.js\" --test-coverage-lines=90 --test-coverage-branches=80 --test-coverage-functions=85 \"test/*.test.js\"",
+    "test:browser": "npm run build && node test/browser/run.mjs",
+    "size": "npm run build && node scripts/size.mjs",
+    "check:package": "npm run build && publint --strict && attw --pack . --profile esm-only --exclude-entrypoints global",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm run test:coverage && npm run size && npm run check:package",
+    "prepublishOnly": "npm run check",
+    "docs": "npm run build && node scripts/docs.mjs",
+    "bench": "npm run build && node bench/run.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
+    "@eslint/js": "^10.0.1",
+    "@fontsource/inter": "^5.3.0",
+    "@zumer/snapdom": "^3.9.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "html-to-image": "^1.11.13",
+    "html2canvas": "^1.4.1",
+    "html2canvas-pro": "^2.6.6",
+    "modern-screenshot": "^4.7.0",
+    "playwright-core": "^1.65.2",
+    "prettier": "^3.10.2",
+    "publint": "^0.3.25",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "overrides": {
+    "tinyexec": "~1.4.0"
+  }
+}

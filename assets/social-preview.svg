@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+
+  <g transform="translate(84 70) scale(3.3)">
+    <rect x="2" y="2" width="60" height="60" rx="14" fill="#4f46e5"/>
+    <path d="M14 25V14h11M39 14h11v11M50 39v11H39M25 50H14V39" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 25l-6.5 7 6.5 7M36 25l6.5 7-6.5 7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g font-family="Figtree, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="96" y="440" font-size="104" font-weight="800" letter-spacing="-2" fill="#fff">html2shot</text>
+    <text x="98" y="500" font-size="40" font-weight="600" fill="#e0e7ff">Screenshot any HTML element in the browser</text>
+    <text x="98" y="566" font-size="27" font-weight="400" fill="#a5b4fc">PNG · JPEG · WebP · SVG · canvas · html2canvas-compatible · web fonts · shadow DOM · 0 deps</text>
+  </g>
+
+  <g font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="22" xml:space="preserve">
+    <rect x="640" y="78" width="590" height="250" rx="12" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".14"/>
+    <text x="664" y="122" fill="#a5b4fc">import <tspan fill="#fff">{ toPng }</tspan> from <tspan fill="#fde68a">'html2shot'</tspan>;</text>
+    <text x="664" y="180" fill="#fff">await toPng<tspan fill="#a5b4fc">(element)</tspan>;</text>
+    <text x="664" y="212" fill="#94a3b8">// a pixel-accurate PNG data URL</text>
+    <text x="664" y="270" fill="#fff">await html2canvas<tspan fill="#a5b4fc">(element)</tspan>;</text>
+    <text x="664" y="302" fill="#94a3b8">// drop-in for html2canvas, faster</text>
+  </g>
+</svg>
